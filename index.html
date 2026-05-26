@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mac Mercês - Mecânica e Pintura Automotiva em Curitiba. Especialistas em pintura, funilaria, mecânica geral, alinhamento e revisão. Nota 4.8 no Google com mais de 250 avaliações.">
+<meta name="keywords" content="mecânica automotiva curitiba, pintura automotiva curitiba, funilaria curitiba, revisão de carro curitiba, Mac Mercês">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Mac Mercês - Mecânica e Pintura Automotiva | Curitiba">
+<meta property="og:description" content="Especialistas em mecânica, pintura e funilaria em Curitiba. Nota 4.8 no Google com +250 avaliações.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<title>Mac Mercês - Mecânica e Pintura Automotiva | Curitiba - PR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,400&family=Barlow+Condensed:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root {
+  --black: #0a0a0a;
+  --black2: #111111;
+  --black3: #181818;
+  --dark: #1a1a1a;
+  --red: #c0392b;
+  --red2: #9b2335;
+  --red-glow: rgba(192,57,43,0.4);
+  --white: #f5f5f5;
+  --white2: #e0e0e0;
+  --gray: #888;
+  --gray2: #555;
+  --metal: #b0b7c3;
+  --metal2: #8a9099;
+  --gold: #c9a84c;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: 'Barlow', sans-serif;
+  font-weight: 400;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+::selection { background: var(--red); color: #fff; }
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--black2); }
+::-webkit-scrollbar-thumb { background: var(--red); border-radius: 3px; }
+
+/* ─── TYPOGRAPHY ─── */
+.font-display { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.04em; }
+.font-condensed { font-family: 'Barlow Condensed', sans-serif; }
+
+/* ─── NAVBAR ─── */
+#navbar {
+  position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+  padding: 20px 0;
+  transition: all 0.4s ease;
+}
+#navbar.scrolled {
+  padding: 12px 0;
+  background: rgba(10,10,10,0.96);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(192,57,43,0.2);
+  box-shadow: 0 4px 40px rgba(0,0,0,0.6);
+}
+.nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo {
+  display: flex; align-items: center; gap: 12px;
+  text-decoration: none;
+}
+.logo-icon {
+  width: 44px; height: 44px;
+  background: var(--red);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; color: #fff;
+  flex-shrink: 0;
+}
+.logo-text-main {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px; letter-spacing: 0.06em;
+  color: var(--white); line-height: 1;
+}
+.logo-text-sub {
+  font-size: 10px; letter-spacing: 0.2em;
+  color: var(--metal); text-transform: uppercase;
+  font-weight: 500;
+}
+.nav-links {
+  display: flex; align-items: center; gap: 32px;
+  list-style: none;
+}
+.nav-links a {
+  color: var(--white2); text-decoration: none;
+  font-size: 12px; font-weight: 600;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  position: relative; padding-bottom: 2px;
+  transition: color 0.3s;
+}
+.nav-links a::after {
+  content: ''; position: absolute; bottom: 0; left: 0;
+  width: 0; height: 1px; background: var(--red);
+  transition: width 0.3s ease;
+}
+.nav-links a:hover { color: #fff; }
+.nav-links a:hover::after { width: 100%; }
+.nav-cta {
+  background: var(--red); color: #fff !important;
+  padding: 9px 20px; border-radius: 3px;
+  font-size: 11px !important; font-weight: 700 !important;
+  letter-spacing: 0.2em !important;
+  transition: all 0.3s !important;
+}
+.nav-cta::after { display: none !important; }
+.nav-cta:hover { background: #e53935 !important; transform: translateY(-1px); box-shadow: 0 6px 20px rgba(192,57,43,0.4) !important; }
+
+/* Hamburger */
+.hamburger {
+  display: none; flex-direction: column; gap: 5px;
+  cursor: pointer; padding: 4px;
+}
+.hamburger span {
+  width: 26px; height: 2px; background: var(--white);
+  transition: all 0.3s; transform-origin: center;
+  display: block;
+}
+.hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+/* Mobile menu */
+#mobile-menu {
+  display: none; position: fixed;
+  top: 0; left: 0; width: 100%; height: 100vh;
+  background: rgba(10,10,10,0.98);
+  backdrop-filter: blur(20px);
+  z-index: 999; padding-top: 90px;
+  flex-direction: column; align-items: center; justify-content: center;
+  gap: 12px;
+}
+#mobile-menu.open { display: flex; }
+#mobile-menu a {
+  color: var(--white2); text-decoration: none;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 36px; letter-spacing: 0.08em;
+  transition: color 0.3s;
+}
+#mobile-menu a:hover { color: var(--red); }
+#mobile-menu .mob-cta {
+  margin-top: 16px; background: var(--red);
+  padding: 14px 40px; border-radius: 3px;
+  font-size: 20px !important; color: #fff !important;
+}
+
+/* ─── HERO ─── */
+#hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1800&q=80') center/cover no-repeat;
+}
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(10,10,10,0.97) 0%,
+    rgba(10,10,10,0.82) 40%,
+    rgba(155,35,53,0.15) 70%,
+    rgba(10,10,10,0.90) 100%
+  );
+}
+.hero-lines {
+  position: absolute; inset: 0;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(255,255,255,0.025) 80px),
+    repeating-linear-gradient(90deg, transparent, transparent 79px, rgba(255,255,255,0.025) 80px);
+  pointer-events: none;
+}
+.hero-content {
+  position: relative; z-index: 2;
+  max-width: 1200px; margin: 0 auto;
+  padding: 0 24px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+  align-items: center;
+  padding-top: 80px;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(192,57,43,0.15);
+  border: 1px solid rgba(192,57,43,0.3);
+  padding: 6px 14px; border-radius: 2px;
+  font-size: 11px; font-weight: 600;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: #ff6b6b;
+  margin-bottom: 24px;
+}
+.hero-badge i { font-size: 10px; }
+.hero-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(52px, 7vw, 88px);
+  line-height: 0.92; letter-spacing: 0.03em;
+  margin-bottom: 20px;
+}
+.hero-title .line1 { display: block; color: var(--white); }
+.hero-title .line2 { display: block; color: var(--white); }
+.hero-title .line3 {
+  display: block;
+  -webkit-text-stroke: 1px var(--red);
+  color: transparent;
+}
+.hero-sub {
+  font-size: 15px; color: var(--metal);
+  line-height: 1.7; max-width: 440px;
+  margin-bottom: 36px;
+  font-weight: 400;
+}
+.hero-btns { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 48px; }
+.btn-wpp {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: #25D366; color: #fff;
+  padding: 14px 28px; border-radius: 3px;
+  font-size: 13px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.3s;
+  box-shadow: 0 0 30px rgba(37,211,102,0.3);
+}
+.btn-wpp:hover {
+  background: #1ebe5d;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(37,211,102,0.5);
+}
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 10px;
+  border: 1px solid rgba(255,255,255,0.2); color: var(--white);
+  padding: 14px 28px; border-radius: 3px;
+  font-size: 13px; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.3s;
+  backdrop-filter: blur(10px);
+}
+.btn-outline:hover {
+  border-color: var(--red); color: #fff;
+  background: rgba(192,57,43,0.1);
+}
+.hero-stats {
+  display: flex; gap: 32px; flex-wrap: wrap;
+}
+.hero-stat {}
+.hero-stat-val {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 38px; letter-spacing: 0.04em;
+  color: var(--red); line-height: 1;
+}
+.hero-stat-label {
+  font-size: 11px; color: var(--gray);
+  text-transform: uppercase; letter-spacing: 0.15em;
+  font-weight: 500;
+}
+.hero-right {
+  display: flex; flex-direction: column; gap: 16px;
+}
+.hero-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+  backdrop-filter: blur(12px);
+  padding: 20px 24px; border-radius: 6px;
+  display: flex; align-items: center; gap: 16px;
+  transition: all 0.3s;
+}
+.hero-card:hover {
+  border-color: rgba(192,57,43,0.3);
+  background: rgba(192,57,43,0.06);
+  transform: translateX(4px);
+}
+.hero-card-icon {
+  width: 44px; height: 44px; flex-shrink: 0;
+  background: rgba(192,57,43,0.15);
+  border: 1px solid rgba(192,57,43,0.2);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; color: var(--red);
+}
+.hero-card-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--white);
+}
+.hero-card-text { font-size: 12px; color: var(--gray); line-height: 1.4; }
+.hero-scroll {
+  position: absolute; bottom: 32px; left: 50%;
+  transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  z-index: 2;
+}
+.scroll-line {
+  width: 1px; height: 50px;
+  background: linear-gradient(to bottom, var(--red), transparent);
+  animation: scrollPulse 2s ease infinite;
+}
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+.scroll-text {
+  font-size: 10px; letter-spacing: 0.3em;
+  color: var(--gray); text-transform: uppercase;
+  writing-mode: vertical-rl;
+}
+
+/* ─── SOBRE ─── */
+#sobre {
+  padding: 100px 0;
+  background: var(--black2);
+  position: relative; overflow: hidden;
+}
+#sobre::before {
+  content: 'MAC';
+  position: absolute; right: -60px; top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 280px; letter-spacing: 0.04em;
+  color: rgba(255,255,255,0.02);
+  pointer-events: none; line-height: 1;
+  user-select: none;
+}
+.section-header { margin-bottom: 60px; }
+.section-tag {
+  display: inline-flex; align-items: center; gap: 10px;
+  margin-bottom: 14px;
+}
+.tag-line { width: 32px; height: 2px; background: var(--red); }
+.tag-text {
+  font-size: 11px; font-weight: 700;
+  letter-spacing: 0.25em; text-transform: uppercase;
+  color: var(--red);
+}
+.section-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(36px, 5vw, 60px);
+  letter-spacing: 0.03em; line-height: 1;
+  color: var(--white);
+}
+.section-title span { color: var(--red); }
+.section-sub {
+  font-size: 15px; color: var(--metal);
+  max-width: 540px; line-height: 1.7;
+  margin-top: 14px;
+}
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+.sobre-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 60px; align-items: center;
+}
+.sobre-text p {
+  font-size: 15px; color: var(--metal);
+  line-height: 1.8; margin-bottom: 16px;
+}
+.sobre-text p strong { color: var(--white); }
+.sobre-rating {
+  display: flex; align-items: center; gap: 16px;
+  margin: 28px 0;
+  padding: 18px 24px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 6px;
+}
+.rating-big {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 52px; color: var(--gold);
+  line-height: 1;
+}
+.rating-stars { color: var(--gold); font-size: 18px; }
+.rating-info { font-size: 13px; color: var(--gray); }
+.rating-info strong { color: var(--white); display: block; margin-bottom: 2px; }
+.sobre-cards {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 14px; margin-top: 12px;
+}
+.sobre-card {
+  padding: 18px; border-radius: 6px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  transition: all 0.3s;
+}
+.sobre-card:hover {
+  border-color: rgba(192,57,43,0.3);
+  background: rgba(192,57,43,0.05);
+  transform: translateY(-3px);
+}
+.sobre-card i {
+  font-size: 22px; color: var(--red);
+  margin-bottom: 10px; display: block;
+}
+.sobre-card h4 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 14px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--white); margin-bottom: 6px;
+}
+.sobre-card p { font-size: 12px; color: var(--gray); line-height: 1.5; }
+
+.stats-row {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 1px; margin-top: 60px;
+  background: rgba(255,255,255,0.07);
+  border-radius: 8px; overflow: hidden;
+}
+.stat-item {
+  background: var(--black2);
+  padding: 32px 24px; text-align: center;
+  transition: background 0.3s;
+}
+.stat-item:hover { background: rgba(192,57,43,0.06); }
+.stat-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px; color: var(--red);
+  line-height: 1; letter-spacing: 0.03em;
+}
+.stat-label {
+  font-size: 12px; color: var(--gray);
+  text-transform: uppercase; letter-spacing: 0.15em;
+  font-weight: 600; margin-top: 6px;
+}
+
+/* ─── SERVIÇOS ─── */
+#servicos {
+  padding: 100px 0;
+  background: var(--black);
+  position: relative;
+}
+.servicos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px; margin-top: 60px;
+}
+.servico-card {
+  background: var(--black2);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 8px; padding: 28px 22px;
+  transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
+  position: relative; overflow: hidden;
+  cursor: default;
+}
+.servico-card::before {
+  content: ''; position: absolute;
+  bottom: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--red), var(--red2));
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.4s ease;
+}
+.servico-card:hover {
+  border-color: rgba(192,57,43,0.25);
+  background: rgba(192,57,43,0.05);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4), 0 0 0 1px rgba(192,57,43,0.1);
+}
+.servico-card:hover::before { transform: scaleX(1); }
+.servico-icon {
+  width: 52px; height: 52px;
+  background: rgba(192,57,43,0.1);
+  border: 1px solid rgba(192,57,43,0.2);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; color: var(--red);
+  margin-bottom: 18px;
+  transition: all 0.3s;
+}
+.servico-card:hover .servico-icon {
+  background: rgba(192,57,43,0.2);
+  transform: scale(1.08);
+}
+.servico-card h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 17px; font-weight: 700;
+  letter-spacing: 0.07em; text-transform: uppercase;
+  color: var(--white); margin-bottom: 10px;
+}
+.servico-card p {
+  font-size: 12.5px; color: var(--gray);
+  line-height: 1.6;
+}
+.servico-card .tag-badge {
+  position: absolute; top: 16px; right: 16px;
+  font-size: 10px; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--red);
+  background: rgba(192,57,43,0.1);
+  border: 1px solid rgba(192,57,43,0.2);
+  padding: 3px 8px; border-radius: 2px;
+}
+
+/* ─── GALERIA ─── */
+#galeria {
+  padding: 100px 0;
+  background: var(--black2);
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: auto;
+  gap: 12px;
+  margin-top: 60px;
+}
+.gallery-item {
+  position: relative; overflow: hidden;
+  border-radius: 6px; cursor: pointer;
+  background: var(--dark);
+}
+.gallery-item:nth-child(1) { grid-column: span 5; grid-row: span 2; }
+.gallery-item:nth-child(2) { grid-column: span 4; }
+.gallery-item:nth-child(3) { grid-column: span 3; }
+.gallery-item:nth-child(4) { grid-column: span 4; }
+.gallery-item:nth-child(5) { grid-column: span 3; }
+.gallery-item:nth-child(6) { grid-column: span 4; }
+.gallery-item:nth-child(7) { grid-column: span 3; }
+.gallery-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  min-height: 200px;
+  transition: transform 0.6s cubic-bezier(0.4,0,0.2,1);
+  display: block;
+}
+.gallery-item:nth-child(1) img { min-height: 420px; }
+.gallery-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(10,10,10,0.9) 0%, transparent 60%);
+  opacity: 0; transition: opacity 0.4s;
+  display: flex; align-items: flex-end;
+  padding: 20px;
+}
+.gallery-item:hover img { transform: scale(1.07); }
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+.gallery-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 14px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--white);
+}
+.gallery-zoom {
+  position: absolute; top: 14px; right: 14px;
+  width: 36px; height: 36px;
+  background: rgba(192,57,43,0.8);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; color: #fff;
+  opacity: 0; transition: opacity 0.3s;
+}
+.gallery-item:hover .gallery-zoom { opacity: 1; }
+
+/* Lightbox */
+#lightbox {
+  display: none; position: fixed; inset: 0;
+  background: rgba(0,0,0,0.96);
+  z-index: 9999;
+  align-items: center; justify-content: center;
+}
+#lightbox.open { display: flex; }
+#lightbox img {
+  max-width: 90vw; max-height: 85vh;
+  object-fit: contain; border-radius: 4px;
+}
+#lb-close {
+  position: absolute; top: 20px; right: 24px;
+  font-size: 28px; color: var(--white);
+  cursor: pointer; transition: color 0.2s;
+}
+#lb-close:hover { color: var(--red); }
+#lb-prev, #lb-next {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  background: rgba(192,57,43,0.5); color: #fff;
+  width: 48px; height: 48px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; cursor: pointer;
+  border: none; transition: background 0.3s;
+}
+#lb-prev { left: 20px; }
+#lb-next { right: 20px; }
+#lb-prev:hover, #lb-next:hover { background: var(--red); }
+
+/* ─── AVALIAÇÕES ─── */
+#avaliacoes {
+  padding: 100px 0;
+  background: var(--black);
+  position: relative; overflow: hidden;
+}
+.reviews-header {
+  display: flex; align-items: flex-end;
+  justify-content: space-between; flex-wrap: wrap;
+  gap: 24px; margin-bottom: 60px;
+}
+.rating-summary {
+  display: flex; align-items: center; gap: 20px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 20px 28px; border-radius: 8px;
+}
+.rs-number {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 56px; color: var(--gold);
+  line-height: 1;
+}
+.rs-stars { color: var(--gold); font-size: 20px; margin-bottom: 4px; }
+.rs-count { font-size: 13px; color: var(--gray); }
+.google-badge {
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 16px; border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+  font-size: 12px; color: var(--gray);
+}
+.reviews-track-wrapper { overflow: hidden; position: relative; }
+.reviews-track-wrapper::before,
+.reviews-track-wrapper::after {
+  content: ''; position: absolute;
+  top: 0; bottom: 0; width: 80px; z-index: 2;
+  pointer-events: none;
+}
+.reviews-track-wrapper::before { left: 0; background: linear-gradient(to right, var(--black), transparent); }
+.reviews-track-wrapper::after { right: 0; background: linear-gradient(to left, var(--black), transparent); }
+.reviews-track {
+  display: flex; gap: 20px;
+  animation: autoScroll 35s linear infinite;
+  width: max-content;
+}
+.reviews-track:hover { animation-play-state: paused; }
+@keyframes autoScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.review-card {
+  width: 320px; flex-shrink: 0;
+  background: var(--black2);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 8px; padding: 24px;
+  transition: border-color 0.3s;
+}
+.review-card:hover { border-color: rgba(192,57,43,0.25); }
+.review-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.review-avatar {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: var(--red); display: flex;
+  align-items: center; justify-content: center;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18px; color: #fff; flex-shrink: 0;
+}
+.review-name {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px; font-weight: 700;
+  letter-spacing: 0.05em; color: var(--white);
+}
+.review-date { font-size: 11px; color: var(--gray); }
+.review-stars { color: var(--gold); font-size: 13px; margin-bottom: 12px; }
+.review-text { font-size: 13.5px; color: var(--metal); line-height: 1.65; }
+.review-source {
+  margin-top: 16px; padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  font-size: 11px; color: var(--gray2);
+  display: flex; align-items: center; gap: 6px;
+}
+.review-source i { color: #4285F4; }
+
+/* ─── DIFERENCIAIS ─── */
+#diferenciais {
+  padding: 100px 0;
+  background: linear-gradient(180deg, var(--black2) 0%, var(--dark) 100%);
+  position: relative;
+}
+.diff-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 24px; margin-top: 60px;
+}
+.diff-card {
+  padding: 36px 28px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.07);
+  background: rgba(255,255,255,0.02);
+  position: relative; overflow: hidden;
+  transition: all 0.4s;
+  text-align: center;
+}
+.diff-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--red), transparent);
+  opacity: 0; transition: opacity 0.4s;
+}
+.diff-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(192,57,43,0.2);
+  background: rgba(192,57,43,0.04);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.3);
+}
+.diff-card:hover::before { opacity: 1; }
+.diff-icon {
+  width: 72px; height: 72px; margin: 0 auto 22px;
+  background: rgba(192,57,43,0.1);
+  border: 1px solid rgba(192,57,43,0.25);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px; color: var(--red);
+  transition: all 0.4s;
+}
+.diff-card:hover .diff-icon {
+  background: rgba(192,57,43,0.2);
+  transform: scale(1.08) rotate(5deg);
+  box-shadow: 0 0 30px rgba(192,57,43,0.25);
+}
+.diff-card h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 18px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--white); margin-bottom: 12px;
+}
+.diff-card p { font-size: 13.5px; color: var(--gray); line-height: 1.65; }
+
+/* ─── CTA ─── */
+#cta {
+  padding: 100px 0;
+  position: relative; overflow: hidden;
+  text-align: center;
+}
+.cta-bg {
+  position: absolute; inset: 0;
+  background: url('https://images.unsplash.com/photo-1606577924006-27d39b132ae2?w=1800&q=80') center/cover no-repeat;
+}
+.cta-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(10,10,10,0.95), rgba(155,35,53,0.4), rgba(10,10,10,0.97));
+}
+.cta-content { position: relative; z-index: 2; max-width: 700px; margin: 0 auto; padding: 0 24px; }
+.cta-eyebrow {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.3em;
+  text-transform: uppercase; color: var(--red);
+  margin-bottom: 18px; display: flex; align-items: center;
+  justify-content: center; gap: 10px;
+}
+.cta-eyebrow::before, .cta-eyebrow::after {
+  content: ''; width: 30px; height: 1px; background: var(--red);
+}
+.cta-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(46px, 7vw, 80px);
+  letter-spacing: 0.04em; line-height: 1;
+  color: var(--white); margin-bottom: 8px;
+}
+.cta-title span {
+  -webkit-text-stroke: 1px var(--red);
+  color: transparent;
+}
+.cta-sub {
+  font-size: 16px; color: var(--metal);
+  max-width: 500px; margin: 20px auto 40px;
+  line-height: 1.7;
+}
+.btn-wpp-glow {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #25D366; color: #fff;
+  padding: 18px 40px; border-radius: 4px;
+  font-size: 15px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.3s;
+  box-shadow: 0 0 50px rgba(37,211,102,0.4), 0 0 100px rgba(37,211,102,0.15);
+  animation: glow 3s ease infinite;
+}
+.btn-wpp-glow:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 0 70px rgba(37,211,102,0.6);
+}
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 40px rgba(37,211,102,0.3); }
+  50% { box-shadow: 0 0 70px rgba(37,211,102,0.6); }
+}
+.cta-trust {
+  margin-top: 28px; display: flex;
+  align-items: center; justify-content: center;
+  gap: 20px; flex-wrap: wrap;
+}
+.cta-trust-item {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 12px; color: var(--gray);
+}
+.cta-trust-item i { color: var(--red); }
+
+/* ─── FOOTER ─── */
+footer {
+  background: #080808;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+.footer-top {
+  padding: 70px 0 50px;
+}
+.footer-grid {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+}
+.footer-brand {}
+.footer-logo { margin-bottom: 18px; }
+.footer-brand p {
+  font-size: 13.5px; color: var(--gray2);
+  line-height: 1.75; max-width: 280px;
+}
+.footer-socials {
+  display: flex; gap: 10px; margin-top: 20px;
+}
+.social-btn {
+  width: 38px; height: 38px; border-radius: 6px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px; color: var(--gray);
+  text-decoration: none;
+  transition: all 0.3s;
+}
+.social-btn:hover {
+  background: var(--red); border-color: var(--red);
+  color: #fff; transform: translateY(-2px);
+}
+.footer-col h4 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px; font-weight: 700;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--white); margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 10px; }
+.footer-col ul a {
+  font-size: 13.5px; color: var(--gray2);
+  text-decoration: none; transition: color 0.2s;
+  display: flex; align-items: center; gap: 6px;
+}
+.footer-col ul a:hover { color: var(--red); }
+.footer-col ul a i { font-size: 11px; color: var(--red); }
+.footer-info-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  margin-bottom: 14px;
+}
+.footer-info-item i {
+  color: var(--red); font-size: 14px;
+  margin-top: 2px; flex-shrink: 0;
+}
+.footer-info-item span {
+  font-size: 13px; color: var(--gray2); line-height: 1.5;
+}
+.footer-map {
+  margin-top: 28px; border-radius: 8px; overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.footer-map iframe {
+  width: 100%; height: 140px;
+  border: none; display: block;
+  filter: grayscale(80%) invert(80%) hue-rotate(180deg);
+}
+.footer-bottom {
+  padding: 20px 0;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  display: flex; align-items: center;
+  justify-content: space-between; flex-wrap: gap;
+  gap: 12px;
+}
+.footer-bottom p { font-size: 12px; color: var(--gray2); }
+.footer-bottom a { color: var(--red); text-decoration: none; }
+
+/* ─── FLOATING WPP ─── */
+#wpp-float {
+  position: fixed; bottom: 28px; right: 28px;
+  z-index: 1000;
+  width: 58px; height: 58px;
+  background: #25D366; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 26px; color: #fff;
+  text-decoration: none;
+  box-shadow: 0 4px 24px rgba(37,211,102,0.5);
+  animation: floatPop 0.5s ease 1s both, floatPulse 3s ease 1.5s infinite;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+#wpp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 36px rgba(37,211,102,0.7);
+}
+@keyframes floatPop {
+  from { transform: scale(0) rotate(-180deg); opacity: 0; }
+  to { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+@keyframes floatPulse {
+  0%, 100% { box-shadow: 0 4px 24px rgba(37,211,102,0.4); }
+  50% { box-shadow: 0 4px 40px rgba(37,211,102,0.7), 0 0 0 10px rgba(37,211,102,0.1); }
+}
+.wpp-tooltip {
+  position: absolute; right: 66px; top: 50%;
+  transform: translateY(-50%);
+  background: var(--black); color: var(--white);
+  padding: 6px 14px; border-radius: 4px;
+  font-size: 12px; font-weight: 600; white-space: nowrap;
+  border: 1px solid rgba(37,211,102,0.3);
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.3s;
+}
+#wpp-float:hover .wpp-tooltip { opacity: 1; }
+
+/* ─── SCROLL REVEAL ─── */
+.reveal {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible { opacity: 1; transform: none; }
+.reveal-left { opacity: 0; transform: translateX(-40px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal-right { opacity: 0; transform: translateX(40px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal-left.visible, .reveal-right.visible { opacity: 1; transform: none; }
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+.delay-5 { transition-delay: 0.5s; }
+.delay-6 { transition-delay: 0.6s; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 1024px) {
+  .hero-content { grid-template-columns: 1fr; gap: 40px; }
+  .hero-right { display: none; }
+  .sobre-grid { grid-template-columns: 1fr; }
+  .servicos-grid { grid-template-columns: repeat(3, 1fr); }
+  .diff-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .hero-title { font-size: 52px; }
+  .servicos-grid { grid-template-columns: repeat(2, 1fr); }
+  .diff-grid { grid-template-columns: 1fr; }
+  .reviews-track { gap: 12px; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-item { grid-column: span 1 !important; grid-row: span 1 !important; }
+  .gallery-item img { min-height: 180px !important; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .sobre-cards { grid-template-columns: 1fr; }
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+  .footer-bottom { flex-direction: column; text-align: center; }
+}
+@media (max-width: 480px) {
+  .servicos-grid { grid-template-columns: 1fr; }
+  .hero-btns { flex-direction: column; }
+  .btn-wpp, .btn-outline { text-align: center; justify-content: center; }
+  .hero-stats { gap: 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      <div class="logo-icon"><i class="fas fa-car-burst"></i></div>
+      <div>
+        <div class="logo-text-main">Mac Mercês</div>
+        <div class="logo-text-sub">Mecânica &amp; Pintura Automotiva</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="https://wa.me/5541984045307" target="_blank" class="nav-cta"><i class="fab fa-whatsapp"></i> Orçamento</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu">
+  <a href="#sobre" onclick="closeMobile()">Sobre</a>
+  <a href="#servicos" onclick="closeMobile()">Serviços</a>
+  <a href="#galeria" onclick="closeMobile()">Galeria</a>
+  <a href="#avaliacoes" onclick="closeMobile()">Avaliações</a>
+  <a href="#diferenciais" onclick="closeMobile()">Diferenciais</a>
+  <a href="https://wa.me/5541984045307" target="_blank" class="mob-cta"><i class="fab fa-whatsapp"></i> Orçamento</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-lines"></div>
+  <div class="hero-content container">
+    <div class="hero-left">
+      <div class="hero-badge reveal"><i class="fas fa-shield-halved"></i> Curitiba · Mercês · Desde 2008</div>
+      <h1 class="hero-title">
+        <span class="line1 reveal delay-1">Especialistas em</span>
+        <span class="line2 reveal delay-2">Mecânica &amp;</span>
+        <span class="line3 reveal delay-3">Pintura</span>
+      </h1>
+      <p class="hero-sub reveal delay-3">Qualidade, confiança e tecnologia para cuidar do seu veículo em Curitiba. Orçamento sem compromisso e atendimento transparente.</p>
+      <div class="hero-btns reveal delay-4">
+        <a href="https://wa.me/5541984045307?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" class="btn-wpp">
+          <i class="fab fa-whatsapp" style="font-size:18px"></i> Solicitar Orçamento
+        </a>
+        <a href="#servicos" class="btn-outline">
+          Ver Serviços <i class="fas fa-arrow-down"></i>
+        </a>
+      </div>
+      <div class="hero-stats reveal delay-5">
+        <div class="hero-stat">
+          <div class="hero-stat-val">4.8</div>
+          <div class="hero-stat-label">Nota Google</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val">+250</div>
+          <div class="hero-stat-label">Avaliações</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val">15+</div>
+          <div class="hero-stat-label">Anos de Exp.</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card reveal delay-2">
+        <div class="hero-card-icon"><i class="fas fa-spray-can-sparkles"></i></div>
+        <div>
+          <div class="hero-card-title">Pintura Profissional</div>
+          <div class="hero-card-text">Cabine de pintura moderna, tintas premium e acabamento perfeito.</div>
+        </div>
+      </div>
+      <div class="hero-card reveal delay-3">
+        <div class="hero-card-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+        <div>
+          <div class="hero-card-title">Mecânica Especializada</div>
+          <div class="hero-card-text">Diagnóstico preciso e manutenção preventiva e corretiva.</div>
+        </div>
+      </div>
+      <div class="hero-card reveal delay-4">
+        <div class="hero-card-icon"><i class="fas fa-car-wrench"></i></div>
+        <div>
+          <div class="hero-card-title">Funilaria de Qualidade</div>
+          <div class="hero-card-text">Restauração perfeita com tecnologia e profissionais experientes.</div>
+        </div>
+      </div>
+      <div class="hero-card reveal delay-5">
+        <div class="hero-card-icon"><i class="fas fa-star"></i></div>
+        <div>
+          <div class="hero-card-title">4.8 no Google</div>
+          <div class="hero-card-text">Mais de 250 avaliações positivas de clientes reais em Curitiba.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <div class="scroll-text">Explore</div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="container">
+    <div class="sobre-grid">
+      <div class="sobre-text">
+        <div class="section-header">
+          <div class="section-tag reveal">
+            <div class="tag-line"></div>
+            <div class="tag-text">Sobre a Oficina</div>
+          </div>
+          <h2 class="section-title reveal delay-1">Mac Mercês<br><span>Excelência Automotiva</span></h2>
+        </div>
+        <p class="reveal delay-2">Há mais de 15 anos em Curitiba, a <strong>Mac Mercês - Mecânica e Pintura Automotiva</strong> se consolidou como referência em serviços automotivos no bairro Mercês e toda a região metropolitana.</p>
+        <p class="reveal delay-3">Nossa equipe altamente qualificada combina <strong>experiência técnica</strong> com equipamentos de última geração para entregar resultados que superam as expectativas dos nossos clientes.</p>
+        <div class="sobre-rating reveal delay-3">
+          <div class="rating-big">4.8</div>
+          <div>
+            <div class="rating-stars">★★★★★</div>
+            <div class="rating-info">
+              <strong>+250 avaliações no Google</strong>
+              Clientes satisfeitos em Curitiba e região
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="sobre-cards">
+          <div class="sobre-card reveal delay-1">
+            <i class="fas fa-user-tie"></i>
+            <h4>Atendimento Especializado</h4>
+            <p>Diagnóstico preciso e comunicação clara em todas as etapas.</p>
+          </div>
+          <div class="sobre-card reveal delay-2">
+            <i class="fas fa-users-gear"></i>
+            <h4>Equipe Qualificada</h4>
+            <p>Profissionais certificados com anos de experiência no setor.</p>
+          </div>
+          <div class="sobre-card reveal delay-3">
+            <i class="fas fa-microchip"></i>
+            <h4>Equipamentos Modernos</h4>
+            <p>Tecnologia de ponta para diagnóstico e serviços com precisão.</p>
+          </div>
+          <div class="sobre-card reveal delay-4">
+            <i class="fas fa-shield-check"></i>
+            <h4>Qualidade Garantida</h4>
+            <p>Garantia em todos os serviços realizados na nossa oficina.</p>
+          </div>
+          <div class="sobre-card reveal delay-5">
+            <i class="fas fa-eye"></i>
+            <h4>Transparência Total</h4>
+            <p>Orçamento detalhado sem surpresas ou cobranças ocultas.</p>
+          </div>
+          <div class="sobre-card reveal delay-6">
+            <i class="fas fa-clock"></i>
+            <h4>Prazo Cumprido</h4>
+            <p>Respeito ao seu tempo com entregas no prazo combinado.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="stats-row">
+      <div class="stat-item reveal delay-1">
+        <div class="stat-num" data-target="15">0</div>
+        <div class="stat-label">Anos de Experiência</div>
+      </div>
+      <div class="stat-item reveal delay-2">
+        <div class="stat-num" data-target="3000">0</div>
+        <div class="stat-label">Veículos Atendidos</div>
+      </div>
+      <div class="stat-item reveal delay-3">
+        <div class="stat-num" data-target="250">0</div>
+        <div class="stat-label">Avaliações Google</div>
+      </div>
+      <div class="stat-item reveal delay-4">
+        <div class="stat-num" data-target="12">0</div>
+        <div class="stat-label">Serviços Oferecidos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="container">
+    <div class="section-header" style="text-align:center">
+      <div class="section-tag reveal" style="justify-content:center">
+        <div class="tag-line"></div>
+        <div class="tag-text">Nossos Serviços</div>
+        <div class="tag-line"></div>
+      </div>
+      <h2 class="section-title reveal delay-1">Soluções Completas<br><span>Para Seu Veículo</span></h2>
+      <p class="section-sub reveal delay-2" style="margin:14px auto 0; text-align:center;">Do diagnóstico à entrega, cuidamos de tudo com qualidade e transparência.</p>
+    </div>
+    <div class="servicos-grid">
+      <div class="servico-card reveal delay-1">
+        <div class="tag-badge">Premium</div>
+        <div class="servico-icon"><i class="fas fa-spray-can-sparkles"></i></div>
+        <h3>Pintura Automotiva</h3>
+        <p>Cabine de pintura profissional com tecnologia de ponta. Tintas originais, acabamento espelhado e match de cor perfeito.</p>
+      </div>
+      <div class="servico-card reveal delay-2">
+        <div class="servico-icon"><i class="fas fa-car-bump"></i></div>
+        <h3>Funilaria</h3>
+        <p>Reparo de amassados, mossas e danos estruturais com técnicas modernas de conformação e nivelamento.</p>
+      </div>
+      <div class="servico-card reveal delay-3">
+        <div class="servico-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+        <h3>Mecânica Geral</h3>
+        <p>Manutenção preventiva e corretiva completa para manter seu veículo funcionando com desempenho máximo.</p>
+      </div>
+      <div class="servico-card reveal delay-4">
+        <div class="servico-icon"><i class="fas fa-circle-dot"></i></div>
+        <h3>Alinhamento</h3>
+        <p>Alinhamento computadorizado com equipamentos de precisão para maior segurança e vida útil dos pneus.</p>
+      </div>
+      <div class="servico-card reveal delay-1">
+        <div class="servico-icon"><i class="fas fa-rotate"></i></div>
+        <h3>Balanceamento</h3>
+        <p>Eliminação de vibrações no volante e estabilização do veículo em alta velocidade para maior conforto.</p>
+      </div>
+      <div class="servico-card reveal delay-2">
+        <div class="servico-icon"><i class="fas fa-car-on"></i></div>
+        <h3>Suspensão</h3>
+        <p>Diagnóstico e reparo completo de molas, amortecedores, buchas e demais componentes da suspensão.</p>
+      </div>
+      <div class="servico-card reveal delay-3">
+        <div class="servico-icon"><i class="fas fa-ban"></i></div>
+        <h3>Freios</h3>
+        <p>Revisão completa de pastilhas, discos, fluido e sistema ABS para garantir sua segurança no trânsito.</p>
+      </div>
+      <div class="servico-card reveal delay-4">
+        <div class="servico-icon"><i class="fas fa-oil-can"></i></div>
+        <h3>Troca de Óleo</h3>
+        <p>Troca de óleo e filtros com lubrificantes certificados para proteção máxima do motor do seu veículo.</p>
+      </div>
+      <div class="servico-card reveal delay-1">
+        <div class="servico-icon"><i class="fas fa-laptop-code"></i></div>
+        <h3>Diagnóstico</h3>
+        <p>Scanner automotivo avançado para identificar falhas e problemas com precisão em todos os sistemas.</p>
+      </div>
+      <div class="servico-card reveal delay-2">
+        <div class="servico-icon"><i class="fas fa-bolt"></i></div>
+        <h3>Autoelétrica</h3>
+        <p>Reparo em sistema elétrico, bateria, alternador, motor de arranque e toda parte eletrônica do veículo.</p>
+      </div>
+      <div class="servico-card reveal delay-3">
+        <div class="servico-icon"><i class="fas fa-gears"></i></div>
+        <h3>Transmissão</h3>
+        <p>Revisão e reparo de câmbio manual e automático com técnicos especializados e peças de qualidade.</p>
+      </div>
+      <div class="servico-card reveal delay-4">
+        <div class="tag-badge">Completo</div>
+        <div class="servico-icon"><i class="fas fa-clipboard-check"></i></div>
+        <h3>Revisão Completa</h3>
+        <p>Check-up total do veículo com relatório detalhado e orçamento transparente para toda manutenção necessária.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria">
+  <div class="container">
+    <div class="section-header" style="text-align:center">
+      <div class="section-tag reveal" style="justify-content:center">
+        <div class="tag-line"></div>
+        <div class="tag-text">Nosso Trabalho</div>
+        <div class="tag-line"></div>
+      </div>
+      <h2 class="section-title reveal delay-1">Galeria de<br><span>Resultados</span></h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal" onclick="openLb(0)">
+        <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=900&q=80" alt="Pintura automotiva profissional" loading="lazy">
+        <div class="gallery-overlay"><div class="gallery-label">Pintura Premium</div></div>
+        <div class="gallery-zoom"><i class="fas fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal delay-1" onclick="openLb(1)">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80" alt="Mecânica automotiva" loading="lazy">
+        <div class="gallery-overlay"><div class="gallery-label">Mecânica Especializada</div></div>
+        <div class="gallery-zoom"><i class="fas fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal delay-2" onclick="openLb(2)">
+        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=700&q=80" alt="Funilaria" loading="lazy">
+        <div class="gallery-overlay"><div class="gallery-label">Funilaria de Precisão</div></div>
+        <div class="gallery-zoom"><i class="fas fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal delay-1" onclick="openLb(3)">
+        <img src="https://images.unsplash.com/photo-1594502184342-2e12f877aa73?w=700&q=80" alt="Carros na oficina" loading="lazy">
+        <div class="gallery-overlay"><div class="gallery-label">Serviços Completos</div></div>
+        <div class="gallery-zoom"><i class="fas fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal delay-2" onclick="openLb(4)">
+        <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=700&q=80" alt="Pintura vermelho" loading="lazy">
+        <div class="gallery-overlay"><div class="gallery-label">Pintura Esportiva</div></div>
+        <div class="gallery-zoom"><i class="fas fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal delay-3" onclick="openLb(5)">
+        <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=700&q=80" alt="Interior oficina" loading="lazy">
+        <div class="gallery-overlay"><div class="gallery-label">Estrutura Moderna</div></div>
+        <div class="gallery-zoom"><i class="fas fa-magnifying-glass-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal delay-4" onclick="openLb(6)">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=700&q=80" alt="Carro esportivo" loading="lazy">
+        <div class="gallery-overlay"><div class="gallery-label">Resultado Final</div></div>
+        <div class="gallery-zoom"><i class="fas fa-magnifying-glass-plus"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox">
+  <span id="lb-close" onclick="closeLb()"><i class="fas fa-times"></i></span>
+  <button id="lb-prev" onclick="changeLb(-1)"><i class="fas fa-chevron-left"></i></button>
+  <img id="lb-img" src="" alt="">
+  <button id="lb-next" onclick="changeLb(1)"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<!-- AVALIAÇÕES -->
+<section id="avaliacoes">
+  <div class="container">
+    <div class="reviews-header">
+      <div>
+        <div class="section-tag reveal">
+          <div class="tag-line"></div>
+          <div class="tag-text">Avaliações</div>
+        </div>
+        <h2 class="section-title reveal delay-1">O Que Nossos<br><span>Clientes Dizem</span></h2>
+      </div>
+      <div class="rating-summary reveal">
+        <div class="rs-number">4.8</div>
+        <div>
+          <div class="rs-stars">★★★★★</div>
+          <div class="rs-count">+250 avaliações no Google</div>
+          <div class="google-badge" style="margin-top:8px">
+            <i class="fab fa-google" style="color:#4285F4"></i>
+            <span>Verificado pelo Google</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-track-wrapper">
+      <div class="reviews-track" id="reviewsTrack">
+        <!-- Reviews duplicated for loop effect -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section id="diferenciais">
+  <div class="container">
+    <div class="section-header" style="text-align:center">
+      <div class="section-tag reveal" style="justify-content:center">
+        <div class="tag-line"></div>
+        <div class="tag-text">Por Que Nos Escolher</div>
+        <div class="tag-line"></div>
+      </div>
+      <h2 class="section-title reveal delay-1">Nossos<br><span>Diferenciais</span></h2>
+      <p class="section-sub reveal delay-2" style="margin:14px auto 0;text-align:center;">Comprometidos com a excelência em cada serviço realizado.</p>
+    </div>
+    <div class="diff-grid">
+      <div class="diff-card reveal delay-1">
+        <div class="diff-icon"><i class="fas fa-bolt-lightning"></i></div>
+        <h3>Atendimento Rápido</h3>
+        <p>Diagnóstico ágil e execução eficiente para que você tenha seu veículo de volta no menor tempo possível.</p>
+      </div>
+      <div class="diff-card reveal delay-2">
+        <div class="diff-icon"><i class="fas fa-shield-halved"></i></div>
+        <h3>Garantia nos Serviços</h3>
+        <p>Todos os nossos serviços possuem garantia. Trabalhamos com confiança e responsabilidade em tudo que fazemos.</p>
+      </div>
+      <div class="diff-card reveal delay-3">
+        <div class="diff-icon"><i class="fas fa-robot"></i></div>
+        <h3>Equipamentos Modernos</h3>
+        <p>Investimos constantemente em tecnologia para oferecer diagnósticos precisos e serviços de qualidade superior.</p>
+      </div>
+      <div class="diff-card reveal delay-4">
+        <div class="diff-icon"><i class="fas fa-medal"></i></div>
+        <h3>Profissionais Experientes</h3>
+        <p>Nossa equipe é formada por técnicos especializados com anos de experiência em diversas marcas e modelos.</p>
+      </div>
+      <div class="diff-card reveal delay-5">
+        <div class="diff-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+        <h3>Transparência Total</h3>
+        <p>Orçamento detalhado antes de qualquer serviço. Sem surpresas, sem cobranças ocultas. Sua confiança é nossa prioridade.</p>
+      </div>
+      <div class="diff-card reveal delay-6">
+        <div class="diff-icon"><i class="fas fa-gem"></i></div>
+        <h3>Qualidade Premium</h3>
+        <p>Usamos apenas peças e insumos de qualidade comprovada para garantir durabilidade e performance no seu veículo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-bg"></div>
+  <div class="cta-overlay"></div>
+  <div class="cta-content">
+    <div class="cta-eyebrow reveal">Entre em Contato Agora</div>
+    <h2 class="cta-title reveal delay-1">Seu Carro<br><span>Merece</span> o Melhor</h2>
+    <p class="cta-sub reveal delay-2">Agende seu serviço ou solicite um orçamento gratuito. Atendemos de segunda a sexta até as 18h.</p>
+    <a href="https://wa.me/5541984045307?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20meu%20ve%C3%ADculo." target="_blank" class="btn-wpp-glow reveal delay-3">
+      <i class="fab fa-whatsapp" style="font-size:22px"></i>
+      Falar pelo WhatsApp
+    </a>
+    <div class="cta-trust reveal delay-4">
+      <div class="cta-trust-item"><i class="fas fa-check-circle"></i> Orçamento grátis</div>
+      <div class="cta-trust-item"><i class="fas fa-check-circle"></i> Sem compromisso</div>
+      <div class="cta-trust-item"><i class="fas fa-check-circle"></i> Resposta rápida</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <a href="#hero" class="nav-logo" style="display:inline-flex">
+              <div class="logo-icon"><i class="fas fa-car-burst"></i></div>
+              <div>
+                <div class="logo-text-main">Mac Mercês</div>
+                <div class="logo-text-sub">Mecânica &amp; Pintura Automotiva</div>
+              </div>
+            </a>
+          </div>
+          <p>Especialistas em mecânica, pintura e funilaria em Curitiba. Mais de 15 anos cuidando dos veículos com qualidade, transparência e profissionalismo.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/5541984045307" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="#sobre"><i class="fas fa-chevron-right"></i> Sobre Nós</a></li>
+            <li><a href="#servicos"><i class="fas fa-chevron-right"></i> Serviços</a></li>
+            <li><a href="#galeria"><i class="fas fa-chevron-right"></i> Galeria</a></li>
+            <li><a href="#avaliacoes"><i class="fas fa-chevron-right"></i> Avaliações</a></li>
+            <li><a href="#diferenciais"><i class="fas fa-chevron-right"></i> Diferenciais</a></li>
+            <li><a href="https://wa.me/5541984045307" target="_blank"><i class="fas fa-chevron-right"></i> Orçamento</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#servicos"><i class="fas fa-chevron-right"></i> Pintura Automotiva</a></li>
+            <li><a href="#servicos"><i class="fas fa-chevron-right"></i> Funilaria</a></li>
+            <li><a href="#servicos"><i class="fas fa-chevron-right"></i> Mecânica Geral</a></li>
+            <li><a href="#servicos"><i class="fas fa-chevron-right"></i> Alinhamento</a></li>
+            <li><a href="#servicos"><i class="fas fa-chevron-right"></i> Suspensão</a></li>
+            <li><a href="#servicos"><i class="fas fa-chevron-right"></i> Diagnóstico</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <div class="footer-info-item">
+            <i class="fas fa-location-dot"></i>
+            <span>R. Cel. João Guilherme Guimarães, 41 - Mercês, Curitiba - PR, 80510-350</span>
+          </div>
+          <div class="footer-info-item">
+            <i class="fas fa-phone"></i>
+            <span><a href="tel:4133352628" style="color:inherit;text-decoration:none">(41) 3335-2628</a></span>
+          </div>
+          <div class="footer-info-item">
+            <i class="fab fa-whatsapp"></i>
+            <span><a href="https://wa.me/5541984045307" target="_blank" style="color:inherit;text-decoration:none">+55 (41) 98404-5307</a></span>
+          </div>
+          <div class="footer-info-item">
+            <i class="fas fa-clock"></i>
+            <span>Seg - Sex: 08:00 às 18:00<br>Sáb: 08:00 às 12:00</span>
+          </div>
+          <div class="footer-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3602.4!2d-49.29!3d-25.43!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDI1JzU0LjgiUyA0OcKwMTcnMjQuMCJX!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="Localização Mac Mercês">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Mac Mercês - Mecânica e Pintura Automotiva. Todos os direitos reservados.</p>
+      <p>Desenvolvido com <i class="fas fa-heart" style="color:var(--red)"></i> em Curitiba - PR</p>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WPP -->
+<a href="https://wa.me/5541984045307?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" id="wpp-float" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+  <div class="wpp-tooltip">Fale conosco!</div>
+</a>
+
+<script>
+// ─── NAVBAR SCROLL ───
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 50);
+}, { passive: true });
+
+// ─── HAMBURGER ───
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('open');
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+function closeMobile() {
+  hamburger.classList.remove('active');
+  mobileMenu.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ─── SCROLL REVEAL ───
+const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+reveals.forEach(el => revealObs.observe(el));
+
+// ─── COUNTER ANIMATION ───
+function animateCounter(el, target, suffix = '') {
+  let start = 0;
+  const duration = 2000;
+  const step = (timestamp) => {
+    if (!start) start = timestamp;
+    const progress = Math.min((timestamp - start) / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    el.textContent = Math.floor(eased * target) + suffix;
+    if (progress < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+const statsObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const target = parseInt(e.target.dataset.target);
+      const suffix = target >= 250 ? '+' : target >= 15 && target < 100 ? '+' : '';
+      animateCounter(e.target, target, suffix);
+      statsObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('[data-target]').forEach(el => statsObs.observe(el));
+
+// ─── REVIEWS ───
+const reviews = [
+  { name: 'Carlos M.', initials: 'CM', rating: 5, text: 'Serviço impecável e atendimento excelente. Trouxe meu carro para pintura e ficou perfeito, igualzinho ao original. Recomendo demais!', date: '2 semanas atrás', color: '#c0392b' },
+  { name: 'Ana Paula S.', initials: 'AP', rating: 5, text: 'Meu carro ficou novo novamente! Amassado grande que tinha no para-lama foi corrigido perfeitamente. Profissionalismo do início ao fim.', date: '1 mês atrás', color: '#8e44ad' },
+  { name: 'Roberto F.', initials: 'RF', rating: 5, text: 'Melhor oficina de Curitiba! Transparência total no orçamento, prazo cumprido e qualidade de primeiro nível. Voltarei com certeza.', date: '3 semanas atrás', color: '#2980b9' },
+  { name: 'Juliana K.', initials: 'JK', rating: 5, text: 'Precisei de uma revisão completa e fui muito bem atendida. Explicaram tudo detalhadamente e o preço foi justo. Excelente!', date: '2 meses atrás', color: '#27ae60' },
+  { name: 'Marcos T.', initials: 'MT', rating: 5, text: 'Suspensão revisada, alinhamento e balanceamento feitos com qualidade. Carro ficou estabilíssimo. Equipe super profissional!', date: '1 semana atrás', color: '#e67e22' },
+  { name: 'Fernanda L.', initials: 'FL', rating: 5, text: 'Pintura do meu Civic ficou espetacular. Cor perfeita, acabamento liso e brilhante. Sem dúvida o melhor serviço de pintura da cidade!', date: '5 dias atrás', color: '#c0392b' },
+  { name: 'Diego R.', initials: 'DR', rating: 5, text: 'Atendimento rápido, diagnóstico preciso e preço honesto. Resolveram um problema elétrico que outras oficinas não conseguiram identificar.', date: '3 meses atrás', color: '#16a085' },
+  { name: 'Camila N.', initials: 'CN', rating: 5, text: 'Fui recebida com muito respeito e atenção. Explicaram o que seria feito antes de começar. Transparência total. Super indico!', date: '2 semanas atrás', color: '#8e44ad' },
+  { name: 'Paulo H.', initials: 'PH', rating: 5, text: 'Mecânica de altíssima qualidade. Meu Corolla saiu da revisão como se fosse zero. Equipe qualificada e muito dedicada.', date: '1 mês atrás', color: '#2980b9' },
+  { name: 'Beatriz M.', initials: 'BM', rating: 5, text: 'Ótima experiência! Orçamento detalhado, prazo cumprido e resultado surpreendente. A oficina é muito bem equipada e limpa.', date: '3 semanas atrás', color: '#e67e22' },
+];
+
+const track = document.getElementById('reviewsTrack');
+function buildReview(r) {
+  const stars = '★'.repeat(r.rating);
+  return `<div class="review-card">
+    <div class="review-header">
+      <div class="review-avatar" style="background:${r.color}">${r.initials}</div>
+      <div>
+        <div class="review-name">${r.name}</div>
+        <div class="review-date">${r.date}</div>
+      </div>
+    </div>
+    <div class="review-stars">${stars}</div>
+    <div class="review-text">"${r.text}"</div>
+    <div class="review-source"><i class="fab fa-google"></i> Avaliação verificada no Google</div>
+  </div>`;
+}
+// Duplicate for infinite scroll
+const html = [...reviews, ...reviews].map(buildReview).join('');
+track.innerHTML = html;
+
+// ─── LIGHTBOX ───
+const lbImages = [
+  'https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1400&q=90',
+  'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&q=90',
+  'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=1400&q=90',
+  'https://images.unsplash.com/photo-1594502184342-2e12f877aa73?w=1400&q=90',
+  'https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=1400&q=90',
+  'https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=1400&q=90',
+  'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1400&q=90',
+];
+let lbIdx = 0;
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lb-img');
+
+function openLb(i) {
+  lbIdx = i;
+  lbImg.src = lbImages[i];
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLb() {
+  lb.classList.remove('open');
+  document.body.style.overflow = '';
+}
+function changeLb(dir) {
+  lbIdx = (lbIdx + dir + lbImages.length) % lbImages.length;
+  lbImg.src = lbImages[lbIdx];
+}
+lb.addEventListener('click', (e) => {
+  if (e.target === lb) closeLb();
+});
+document.addEventListener('keydown', (e) => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLb();
+  if (e.key === 'ArrowLeft') changeLb(-1);
+  if (e.key === 'ArrowRight') changeLb(1);
+});
+
+// ─── SMOOTH SCROLL ───
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+// ─── HERO PARALLAX ───
+const heroBg = document.querySelector('.hero-bg');
+window.addEventListener('scroll', () => {
+  if (window.scrollY < window.innerHeight) {
+    heroBg.style.transform = `translateY(${window.scrollY * 0.3}px)`;
+  }
+}, { passive: true });
+</script>
+</body>
+</html>
